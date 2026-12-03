@@ -1,0 +1,16 @@
+#Declaração de variáveis
+real nota1,nota2,nota3,nota4,media
+
+#Entrada
+ler(nota1,nota2,nota3,nota4)
+media <- (nota1+nota2+nota3+nota4)/4
+
+#Saída
+se media >=7.0:
+    escrever("Aprovado")
+       
+senao se media <5.0:
+    escrever("Reprovado")
+
+senão:
+    escrever("Recuperação")

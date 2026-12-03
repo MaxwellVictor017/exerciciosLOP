@@ -1,0 +1,15 @@
+#Declaração de variáveis
+real a
+
+#Entrada
+ler(a)
+
+
+#Saída
+se a mod 2 != 0.0 :
+    a <- a + 8
+       
+senao:
+    a <- a + 5
+
+escrever("O Valor do número é: " + a)

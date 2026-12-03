@@ -1,0 +1,15 @@
+#Declaração de variáveis
+inteiro num
+
+
+#Entrada
+ler(num)
+
+
+#Saída
+se num >= 0:
+    num <- num * 2
+    escrever("O número é POSITIVO:", num)
+senão:
+    num <- num * 3
+    escrever("O número é NEGATIVO: " + num)

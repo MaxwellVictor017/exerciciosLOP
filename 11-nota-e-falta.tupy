@@ -1,0 +1,17 @@
+#Declaração de variáveis
+inteiro falta
+real notaFinal
+
+#Entrada
+ler(falta, notaFinal)
+
+#Saída
+se falta>15:
+    escrever("O Aluno já está reprovado")
+   
+senao se falta<=15:
+    se notaFinal>=50.0:
+        escrever("O Aluno está APROVADO")
+    senao:
+        escrever("O Aluno está REPROVADO por Nota")
+escrever("Faltas: " + falta + " Nota Final: " + notaFinal)

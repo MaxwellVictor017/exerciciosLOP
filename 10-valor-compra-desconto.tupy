@@ -1,0 +1,20 @@
+#Declaração de variáveis
+real valorCompra
+
+#Entrada
+ler(valorCompra)
+
+#Saída
+enquanto valorCompra <= 0.0:
+    escrever("Não digite um valor menor nem igual a Zero")
+    ler(valorCompra)
+    
+se valorCompra > 100.0:
+    valorCompra <- valorCompra - (valorCompra * 0.10)
+    escrever("O valor total da compra com o desconto (10%): " + valorCompra)
+
+senao:
+    valorCompra <- valorCompra - (valorCompra * 0.05)
+    escrever("O valor total da compra com o desconto (5%): " + valorCompra)
+    
+parar

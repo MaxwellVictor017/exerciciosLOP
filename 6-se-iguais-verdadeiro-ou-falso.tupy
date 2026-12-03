@@ -1,0 +1,16 @@
+#Declaração de variáveis
+logico a,b
+
+#Entrada
+a <- verdadeiro
+b <- verdadeiro
+
+#Saída
+se a e b == verdadeiro :
+    escrever("Ambos são Verdadeiros")
+    
+senao se a e b == falso:
+    escrever("Ambos São negativos")
+    
+senao:
+    escrever("Ambos São Diferentes")
